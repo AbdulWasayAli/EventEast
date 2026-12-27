@@ -13,6 +13,17 @@
 
 ---
 
+## 📦 Download APK (Android)
+
+Try the latest release build of **EventEast** on your Android device:
+
+- **Latest Release:** [Download APK from GitHub Releases](https://github.com/AbdulWasayAli/EventEast/releases/latest)
+- **File:** `app-release.apk` (~76 MB)
+- **Version:** `v1.0.0`
+- **Platform:** Android (enable *"Install from unknown sources"* if prompted)
+
+---
+
 ## 👥 User Roles & Features
 
 ### 1. 🎟️ Attendee (General User)
