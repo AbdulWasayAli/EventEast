@@ -39,6 +39,21 @@
 
 ## Screenshots
 
+<p align="center">
+  <img src="docs/screens/banner_01_get_started.webp" width="100%" alt="EventEast — Onboarding, Sign In and Create Account" />
+</p>
+
+<p align="center">
+  <img src="docs/screens/banner_02_attendee.webp" width="100%" alt="EventEast — Dashboard, Explore Events, Event Details, Venue Map, Feedback and Certificate" />
+</p>
+
+<p align="center">
+  <img src="docs/screens/banner_03_organize_admin.webp" width="100%" alt="EventEast — Organizer Dashboard, QR Scanner, Admin Dashboard, Manage Users, Manage Events, Approvals and Analytics" />
+</p>
+
+<details>
+<summary><b>🖼️ View individual screens</b></summary>
+
 ### Onboarding
 
 | Discover Events | Instant Registration | Stay Updated | Role-Based Access |
@@ -76,6 +91,8 @@
 | Pending Approvals | Analytics & Reports |
 | :---: | :---: |
 | <img src="docs/screens/approvals.webp" width="230" alt="Pending Approvals" /> | <img src="docs/screens/analytics_reports.webp" width="230" alt="Analytics & Reports" /> |
+
+</details>
 
 ---
 
@@ -235,7 +252,7 @@ EventEast/
 ├── android/                        # Native Android build configs & manifests
 ├── docs/
 │   ├── banner.webp                 # README hero banner
-│   └── screens/                    # Framed phone mockups used in README
+│   └── screens/                    # Showcase banners & framed phone mockups
 ├── ios/                            # Native iOS build configs & plists
 ├── screenshots/                    # Raw app screenshots
 ├── assets/
