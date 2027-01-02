@@ -4,6 +4,43 @@
 
 ---
 
+## 📱 Screenshots
+
+### 🚀 Onboarding
+| Discover Events | Instant QR Pass | Stay Updated | Role-Based Access |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/onboarding_1.jpg" width="200"/> | <img src="screenshots/onboarding_2.jpg" width="200"/> | <img src="screenshots/onboarding_3.jpg" width="200"/> | <img src="screenshots/onboarding_4.jpg" width="200"/> |
+
+### 🔐 Authentication
+| Sign In | Create Account |
+| :---: | :---: |
+| <img src="screenshots/login.jpg" width="200"/> | <img src="screenshots/register.jpg" width="200"/> |
+
+### 🎟️ Attendee Flow
+| Dashboard | Explore Events | Event Details |
+| :---: | :---: | :---: |
+| <img src="screenshots/attendee_dashboard.jpg" width="200"/> | <img src="screenshots/explore_events.jpg" width="200"/> | <img src="screenshots/event_details.jpg" width="200"/> |
+
+| Venue Map & Route | Leave Feedback | My Certificate |
+| :---: | :---: | :---: |
+| <img src="screenshots/event_map.jpg" width="200"/> | <img src="screenshots/feedback.jpg" width="200"/> | <img src="screenshots/certificate.jpg" width="200"/> |
+
+### 🎪 Organizer Flow
+| Organizer Dashboard | QR Attendance Scanner |
+| :---: | :---: |
+| <img src="screenshots/organizer_dashboard.jpg" width="200"/> | <img src="screenshots/qr_scanner.jpg" width="200"/> |
+
+### 🛡️ Admin Flow
+| Admin Dashboard | Manage Users | Manage Events |
+| :---: | :---: | :---: |
+| <img src="screenshots/admin_dashboard.jpg" width="200"/> | <img src="screenshots/manage_users.jpg" width="200"/> | <img src="screenshots/manage_events.jpg" width="200"/> |
+
+| Pending Approvals | Analytics & Reports |
+| :---: | :---: |
+| <img src="screenshots/approvals.jpg" width="200"/> | <img src="screenshots/analytics_reports.jpg" width="200"/> |
+
+---
+
 ## 📱 App Overview
 
 **EventEast** provides a complete end-to-end event lifecycle experience:
