@@ -1,112 +1,243 @@
-# EventEast — Comprehensive Event Management System
+<div align="center">
+  <img src="docs/banner.webp" alt="EventEast — Discover. Organize. Celebrate." width="100%" />
+</div>
 
-> A modern, full-featured event management mobile application built with **Flutter** and **Firebase**, supporting three distinct user roles: **Attendees**, **Organizers**, and **Platform Administrators**.
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Firebase-Backend-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Material%203-Design%20System-007E7B?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Material 3" />
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android" />
+  <img src="https://img.shields.io/badge/Version-1.0.0-0F172A?style=for-the-badge" alt="Version 1.0.0" />
+</p>
+
+<p align="center">
+  <a href="#overview"><b>Overview</b></a> &nbsp;·&nbsp;
+  <a href="#screenshots"><b>Screenshots</b></a> &nbsp;·&nbsp;
+  <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
+  <a href="#user-roles"><b>Features</b></a> &nbsp;·&nbsp;
+  <a href="#tech-stack"><b>Tech Stack</b></a> &nbsp;·&nbsp;
+  <a href="#quick-start"><b>Quick Start</b></a>
+</p>
 
 ---
 
-## 📱 Screenshots
+## Overview
 
-### 🚀 Onboarding
-| Discover Events | Instant QR Pass | Stay Updated | Role-Based Access |
+**EventEast** is a complete, role-based event management mobile application built with **Flutter** and **Firebase**. One codebase delivers three tailored experiences across the full event lifecycle:
+
+| 🎟️ Attendee | 🎪 Organizer | 🛡️ Admin |
+| :--- | :--- | :--- |
+| Discover events, register instantly, get QR passes, navigate venues, download certificates, and share feedback. | Create and manage events, track live registrations, scan QR check-ins, send announcements, and review attendee feedback. | Oversee platform activity, manage users, moderate events and content, approve organizers, and resolve reports. |
+
+<p align="center">
+  <a href="https://github.com/AbdulWasayAli/EventEast/releases/latest">
+    <img src="https://img.shields.io/badge/Download%20APK-v1.0.0%20%C2%B7%2076%20MB-007E7B?style=for-the-badge&logo=android&logoColor=white" alt="Download EventEast APK" />
+  </a>
+</p>
+
+---
+
+## Screenshots
+
+### Onboarding
+
+| Discover Events | Instant Registration | Stay Updated | Role-Based Access |
 | :---: | :---: | :---: | :---: |
-| <img src="screenshots/onboarding_1.jpg" width="200"/> | <img src="screenshots/onboarding_2.jpg" width="200"/> | <img src="screenshots/onboarding_3.jpg" width="200"/> | <img src="screenshots/onboarding_4.jpg" width="200"/> |
+| <img src="docs/screens/onboarding_1.webp" width="185" alt="Onboarding: Discover Events" /> | <img src="docs/screens/onboarding_2.webp" width="185" alt="Onboarding: Instant Registration" /> | <img src="docs/screens/onboarding_3.webp" width="185" alt="Onboarding: Stay Updated" /> | <img src="docs/screens/onboarding_4.webp" width="185" alt="Onboarding: Role-Based Access" /> |
 
-### 🔐 Authentication
+### Authentication
+
 | Sign In | Create Account |
 | :---: | :---: |
-| <img src="screenshots/login.jpg" width="200"/> | <img src="screenshots/register.jpg" width="200"/> |
+| <img src="docs/screens/login.webp" width="230" alt="Sign In screen" /> | <img src="docs/screens/register.webp" width="230" alt="Create Account screen" /> |
 
-### 🎟️ Attendee Flow
+### Attendee Flow
+
 | Dashboard | Explore Events | Event Details |
 | :---: | :---: | :---: |
-| <img src="screenshots/attendee_dashboard.jpg" width="200"/> | <img src="screenshots/explore_events.jpg" width="200"/> | <img src="screenshots/event_details.jpg" width="200"/> |
+| <img src="docs/screens/attendee_dashboard.webp" width="230" alt="Attendee Dashboard" /> | <img src="docs/screens/explore_events.webp" width="230" alt="Explore Events" /> | <img src="docs/screens/event_details.webp" width="230" alt="Event Details" /> |
 
 | Venue Map & Route | Leave Feedback | My Certificate |
 | :---: | :---: | :---: |
-| <img src="screenshots/event_map.jpg" width="200"/> | <img src="screenshots/feedback.jpg" width="200"/> | <img src="screenshots/certificate.jpg" width="200"/> |
+| <img src="docs/screens/event_map.webp" width="230" alt="Venue Map & Route" /> | <img src="docs/screens/feedback.webp" width="230" alt="Leave Feedback" /> | <img src="docs/screens/certificate.webp" width="230" alt="My Certificate" /> |
 
-### 🎪 Organizer Flow
+### Organizer Flow
+
 | Organizer Dashboard | QR Attendance Scanner |
 | :---: | :---: |
-| <img src="screenshots/organizer_dashboard.jpg" width="200"/> | <img src="screenshots/qr_scanner.jpg" width="200"/> |
+| <img src="docs/screens/organizer_dashboard.webp" width="230" alt="Organizer Dashboard" /> | <img src="docs/screens/qr_scanner.webp" width="230" alt="QR Attendance Scanner" /> |
 
-### 🛡️ Admin Flow
+### Admin Flow
+
 | Admin Dashboard | Manage Users | Manage Events |
 | :---: | :---: | :---: |
-| <img src="screenshots/admin_dashboard.jpg" width="200"/> | <img src="screenshots/manage_users.jpg" width="200"/> | <img src="screenshots/manage_events.jpg" width="200"/> |
+| <img src="docs/screens/admin_dashboard.webp" width="230" alt="Admin Dashboard" /> | <img src="docs/screens/manage_users.webp" width="230" alt="Manage Users" /> | <img src="docs/screens/manage_events.webp" width="230" alt="Manage Events" /> |
 
 | Pending Approvals | Analytics & Reports |
 | :---: | :---: |
-| <img src="screenshots/approvals.jpg" width="200"/> | <img src="screenshots/analytics_reports.jpg" width="200"/> |
+| <img src="docs/screens/approvals.webp" width="230" alt="Pending Approvals" /> | <img src="docs/screens/analytics_reports.webp" width="230" alt="Analytics & Reports" /> |
 
 ---
 
-## 📱 App Overview
+## Download
 
-**EventEast** provides a complete end-to-end event lifecycle experience:
-- Attendees discover, register, and attend events with QR passes.
-- Organizers create, manage, and monitor their events in real time.
-- Admins oversee the entire platform — users, content, and approvals.
-
----
-
-## 📦 Download APK (Android)
-
-Try the latest release build of **EventEast** on your Android device:
+Try the latest release of **EventEast** on your Android device:
 
 - **Latest Release:** [Download APK from GitHub Releases](https://github.com/AbdulWasayAli/EventEast/releases/latest)
 - **File:** `app-release.apk` (~76 MB)
 - **Version:** `v1.0.0`
-- **Platform:** Android (enable *"Install from unknown sources"* if prompted)
+- **Platform:** Android — enable *"Install from unknown sources"* if prompted
 
 ---
 
-## 👥 User Roles & Features
+## User Roles
 
 ### 1. 🎟️ Attendee (General User)
-- **Onboarding**: Smooth onboarding screens on first install.
-- **Home Dashboard**: Browse upcoming, trending, and nearby events with banners and category filters.
-- **Search & Filter**: Filter events by category, date range, location, and keywords.
-- **Event Details**: Full event view — description, agenda, pricing, capacity, organizer info.
-- **Interactive Map**: View exact venue location on OpenStreetMap (`flutter_map`).
-- **Register & QR Pass**: Instant QR pass generation (`qr_flutter`) stored in Firestore.
-- **My Events**: Track registered, upcoming, and past events.
-- **Favorites**: Bookmark events to a personal wishlist.
-- **Certificate**: Download/preview attendance certificate (PDF via `pdf` & `printing`).
-- **Gallery**: Browse event highlight photos uploaded by organizers.
-- **Feedback & Rating**: Submit multi-star reviews and comments (`flutter_rating_bar`).
-- **Notifications**: Receive push & local alerts for event updates.
-
----
+- **Onboarding** — Smooth onboarding screens on first install.
+- **Home Dashboard** — Browse upcoming, trending, and nearby events with banners and category filters.
+- **Search & Filter** — Filter events by category, date range, location, and keywords.
+- **Event Details** — Full event view with description, agenda, pricing, capacity, and organizer info.
+- **Interactive Map** — View exact venue location on OpenStreetMap (`flutter_map`).
+- **Register & QR Pass** — Instant QR pass generation (`qr_flutter`) stored in Firestore.
+- **My Events** — Track registered, upcoming, and past events.
+- **Favorites** — Bookmark events to a personal wishlist.
+- **Certificate** — Download or preview attendance certificate (PDF via `pdf` & `printing`).
+- **Gallery** — Browse event highlight photos uploaded by organizers.
+- **Feedback & Rating** — Submit multi-star reviews and comments (`flutter_rating_bar`).
+- **Notifications** — Receive push and local alerts for event updates.
 
 ### 2. 🎪 Organizer
-- **Organizer Dashboard**: Real-time stats — total events, registrations, attendance, check-ins.
-- **Create & Edit Events**: Set title, description, category, datetime, capacity, and banner image.
-- **Location Picker**: Drop a pin on interactive map to set exact GPS coordinates.
-- **Participants Roster**: View and search registered attendees and their status.
-- **QR Attendance Scanner**: Scan attendee QR passes for real-time check-in (`mobile_scanner`).
-- **Broadcast Announcements**: Send instant push notifications to all registered attendees.
-- **Gallery Upload**: Upload post-event photos for attendees to browse.
-- **Feedback Review**: View attendee ratings and comments on your events.
-
----
+- **Organizer Dashboard** — Real-time stats for total events, registrations, attendance, and check-ins.
+- **Create & Edit Events** — Set title, description, category, date/time, capacity, and banner image.
+- **Location Picker** — Drop a pin on the interactive map to set exact GPS coordinates.
+- **Participants Roster** — View and search registered attendees and their status.
+- **QR Attendance Scanner** — Scan attendee QR passes for real-time check-in (`mobile_scanner`).
+- **Broadcast Announcements** — Send instant push notifications to all registered attendees.
+- **Gallery Upload** — Upload post-event photos for attendees to browse.
+- **Feedback Review** — View attendee ratings and comments on your events.
 
 ### 3. 🛡️ Platform Administrator
-- **Admin Dashboard**: Platform-wide metrics — user count, organizer approvals, total events.
-- **User & Role Management**: View, activate, suspend, or update user permissions.
-- **Event Moderation**: Edit or remove events that violate platform guidelines.
-- **Organizer Approvals**: Review and approve/reject organizer verification requests.
-- **Content Moderation**: Inspect flagged gallery uploads, reviews, or comments.
-- **Reports & Escalations**: Resolve user complaints and policy violation reports.
+- **Admin Dashboard** — Platform-wide metrics for users, organizer approvals, and total events.
+- **User & Role Management** — View, activate, suspend, or update user permissions.
+- **Event Moderation** — Edit or remove events that violate platform guidelines.
+- **Organizer Approvals** — Review and approve or reject organizer verification requests.
+- **Content Moderation** — Inspect flagged gallery uploads, reviews, or comments.
+- **Reports & Escalations** — Resolve user complaints and policy violation reports.
 
 ---
 
-## 📂 Project Folder Structure
+## Tech Stack
+
+| Category | Technology |
+| :--- | :--- |
+| **Framework** | Flutter (Material 3) |
+| **Backend** | Firebase Authentication, Cloud Firestore, Cloud Storage |
+| **Push Notifications** | Firebase Cloud Messaging (FCM) + `flutter_local_notifications` |
+| **State Management** | `provider: ^6.1.5+1` |
+| **Maps** | `flutter_map: ^7.0.2` (OpenStreetMap) + `latlong2` + `geolocator` |
+| **Image Hosting** | Cloudinary via `ImageUploadService` |
+| **QR Code** | `qr_flutter` (generation) + `mobile_scanner` (camera scan check-in) |
+| **PDF / Certificates** | `pdf: ^3.10.4` + `printing: ^5.11.1` |
+| **Google Sign-In** | `google_sign_in: 6.2.1` |
+| **Image Picker** | `image_picker: ^1.1.2` + `cached_network_image` |
+| **Ratings** | `flutter_rating_bar: ^4.0.1` |
+| **Connectivity** | `connectivity_plus: ^6.0.5` |
+| **Sharing** | `share_plus: ^13.3.0` |
+| **Persistence** | `shared_preferences: ^2.3.2` |
+| **Networking** | `http: ^1.6.0` + `googleapis_auth: ^2.3.3` |
+
+---
+
+## Quick Start
+
+### Prerequisites
+- **Flutter SDK** `^3.11.4` — verify with `flutter --version`
+- **Android Studio / VS Code** with Flutter & Dart plugins
+- **Connected device** or emulator/simulator
+
+### Setup
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/AbdulWasayAli/EventEast.git
+cd EventEast
+
+# 2. Install dependencies
+flutter pub get
+
+# 3. Verify Firebase config files are present:
+#    android/app/google-services.json
+#    lib/firebase_options.dart
+#    assets/service-account.json
+
+# 4. Check connected devices
+flutter devices
+
+# 5. Run the app
+flutter run
+
+# 6. Build release APK
+flutter build apk --release
+```
+
+> **Note:** Cloud features require valid Firebase credentials. Make sure the configuration files point to your own Firebase project (`assets/service-account.json` is not tracked in Git).
+
+---
+
+## Firebase Services
+
+| Service | Purpose |
+| :--- | :--- |
+| **Firebase Auth** | Email/password login, Google Sign-In, role-based session management |
+| **Cloud Firestore** | Events, users, registrations, notifications, feedback, and gallery data |
+| **Cloud Storage** | Event banner images and gallery photo uploads |
+| **Firebase Cloud Messaging** | Push notifications for event updates and announcements |
+
+---
+
+## Maps
+
+EventEast uses **OpenStreetMap** (free, no billing key required):
+
+- **`LocationPickerScreen`** — Organizers drop a pin to set event GPS coordinates.
+- **`EventMapScreen`** — Attendees view the venue on a map and open navigation apps via `url_launcher`.
+
+---
+
+## Screens at a Glance
+
+| Screen | Role | Description |
+| :--- | :--- | :--- |
+| Splash Screen | All | Animated intro that auto-routes by login state and role |
+| Onboarding | Guest | 4-slide first-launch introduction (shown once) |
+| Login / Register | Guest | Email + Google Sign-In with role selection |
+| Home Dashboard | Attendee | Event feed, banners, and categories |
+| Event Details | Attendee | Full event info with map and registration |
+| QR Pass | Attendee | Digital QR pass for event check-in |
+| My Events | Attendee | Registered and past events tracker |
+| Certificate | Attendee | PDF attendance certificate download |
+| Organizer Dashboard | Organizer | Analytics for events, registrations, and check-ins |
+| Create/Edit Event | Organizer | Full event creation form with map pin |
+| QR Scanner | Organizer | Live camera QR scan for attendee check-in |
+| Admin Dashboard | Admin | Platform-wide stats and control panel |
+| Manage Users | Admin | User role and status management |
+| Approvals | Admin | Organizer verification request review |
+
+---
+
+## Project Structure
+
+<details>
+<summary><b>📂 View full project structure</b></summary>
 
 ```text
 EventEast/
 ├── android/                        # Native Android build configs & manifests
+├── docs/
+│   ├── banner.webp                 # README hero banner
+│   └── screens/                    # Framed phone mockups used in README
 ├── ios/                            # Native iOS build configs & plists
+├── screenshots/                    # Raw app screenshots
 ├── assets/
 │   ├── images/
 │   │   └── logo.jpg                # App logo used for launcher icon
@@ -196,105 +327,16 @@ EventEast/
 └── README.md
 ```
 
----
-
-## ⚙️ Tech Stack & Key Libraries
-
-| Category | Technology |
-|---|---|
-| **Framework** | Flutter (Material 3) |
-| **Backend** | Firebase Authentication, Cloud Firestore, Cloud Storage |
-| **Push Notifications** | Firebase Cloud Messaging (FCM) + `flutter_local_notifications` |
-| **State Management** | `provider: ^6.1.5` |
-| **Maps** | `flutter_map: ^7.0.2` (OpenStreetMap) + `latlong2` + `geolocator` |
-| **Image Hosting** | Cloudinary via `ImageUploadService` |
-| **QR Code** | `qr_flutter` (generation) + `mobile_scanner` (camera scan check-in) |
-| **PDF / Certificates** | `pdf: ^3.10.4` + `printing: ^5.11.1` |
-| **Google Sign-In** | `google_sign_in: 6.2.1` |
-| **Image Picker** | `image_picker: ^1.1.2` + `cached_network_image` |
-| **Ratings** | `flutter_rating_bar: ^4.0.1` |
-| **Connectivity** | `connectivity_plus: ^6.0.5` |
-| **Sharing** | `share_plus: ^13.3.0` |
-| **Persistence** | `shared_preferences: ^2.3.2` |
-| **Networking** | `http: ^1.6.0` + `googleapis_auth: ^2.3.3` |
+</details>
 
 ---
 
-## 🚀 How to Run (Step-by-Step)
+<div align="center">
 
-### Prerequisites
-- **Flutter SDK**: `^3.11.4` — verify with `flutter --version`
-- **Android Studio / VS Code** with Flutter & Dart plugins
-- **Connected Device** or Emulator/Simulator
+### 👨‍💻 Developed by Abdul Wasay Ali
 
-### Setup
+[GitHub](https://github.com/AbdulWasayAli) &nbsp;·&nbsp; [EventEast Repository](https://github.com/AbdulWasayAli/EventEast)
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/AbdulWasayAli/EventEast.git
-cd EventEast
+<sub>Built with Flutter & Firebase — if you find this project useful, consider giving it a ⭐</sub>
 
-# 2. Install dependencies
-flutter pub get
-
-# 3. Verify Firebase config files are present:
-#    android/app/google-services.json
-#    lib/firebase_options.dart
-#    assets/service-account.json
-
-# 4. Check connected devices
-flutter devices
-
-# 5. Run the app
-flutter run
-
-# 6. Build release APK
-flutter build apk --release
-```
-
----
-
-## 🔥 Firebase Services Used
-
-| Service | Purpose |
-|---|---|
-| **Firebase Auth** | Email/password login, Google Sign-In, role-based session management |
-| **Cloud Firestore** | Events, users, registrations, notifications, feedback, gallery data |
-| **Cloud Storage** | Event banner images & gallery photo uploads |
-| **Firebase Cloud Messaging** | Push notifications for event updates & announcements |
-
----
-
-## 🗺️ Map Feature
-
-EventEast uses **OpenStreetMap** (free, no billing key required):
-- **`LocationPickerScreen`** — Organizers drop a pin to set event GPS coordinates.
-- **`EventMapScreen`** — Attendees view the venue on a map and open navigation apps via `url_launcher`.
-
----
-
-## 📸 App Screens Summary
-
-| Screen | Role | Description |
-|---|---|---|
-| Splash Screen | All | Animated intro → auto-routes by login state & role |
-| Onboarding | Guest | 4-slide first-launch introduction (shown once) |
-| Login / Register | Guest | Email + Google Sign-In with role selection |
-| Home Dashboard | Attendee | Event feed, banners, categories |
-| Event Details | Attendee | Full event info with map & registration |
-| QR Pass | Attendee | Digital QR pass for event check-in |
-| My Events | Attendee | Registered & past events tracker |
-| Certificate | Attendee | PDF attendance certificate download |
-| Organizer Dashboard | Organizer | Analytics — events, registrations, check-ins |
-| Create/Edit Event | Organizer | Full event creation form with map pin |
-| QR Scanner | Organizer | Live camera QR scan for attendee check-in |
-| Admin Dashboard | Admin | Platform-wide stats & control panel |
-| Manage Users | Admin | User role & status management |
-| Approvals | Admin | Organizer verification request review |
-
----
-
-## 👨‍💻 Developer
-
-**Abdul Wasay Ali**
-GitHub: [@AbdulWasayAli](https://github.com/AbdulWasayAli)
+</div>
